@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+backend/.venv/
+env/
+.env
+
+# Installed ML dependencies / weights
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+
+# Model/data storage
+backend/data/
+
+# Frontend
+node_modules/
+dist/
+build/
+*.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Dev orchestration runtime state
+.dev/
+# Internal agent instructions (not for public distribution)
+AGENTS.md

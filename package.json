@@ -1,0 +1,11 @@
+{
+  "name": "yolo-project",
+  "private": true,
+  "version": "0.1.0",
+  "description": "YOLO object detection app - dev process orchestration",
+  "scripts": {
+    "dev:all": "node scripts/dev.js all",
+    "dev:stop": "node scripts/dev.js stop",
+    "dev:status": "node scripts/dev.js status"
+  }
+}

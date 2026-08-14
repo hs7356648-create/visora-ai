@@ -1,0 +1,14 @@
+# API framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Settings
+pydantic-settings
+
+# ML foundation (pulls torch, torchvision, opencv, numpy, etc.)
+ultralytics
+
+# Image handling
+Pillow
+numpy
