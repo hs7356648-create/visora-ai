@@ -1,5 +1,7 @@
 # VISORA AI
 
+[![CI](https://github.com/hs7356648-create/visora-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/hs7356648-create/visora-ai/actions/workflows/ci.yml)
+
 **Real-time AI object detection and computer-vision analytics platform.**
 
 Visora AI is a web application that uses Ultralytics YOLO to detect, track, count and monitor
