@@ -8,6 +8,42 @@ FastAPI backend, and supports a phone camera over WebRTC.
 
 ---
 
+## Demo
+
+Real screenshots captured from the running application (YOLO detections on the standard demo scene):
+
+![Landing page](docs/images/landing.png)
+
+*Landing page*
+
+![Live detection](docs/images/live-detection.png)
+
+*Live workspace with real YOLO bounding boxes and status badges*
+
+![Tracking & counting](docs/images/tracking-counting.png)
+
+*Object tracking IDs and the counting line over the live video*
+
+![Zones & alerts](docs/images/zones-alerts.png)
+
+*A configured detection zone with entry/exit monitoring*
+
+![Results overview](docs/images/results-overview.png)
+
+*Results Overview with KPIs from a real recorded session*
+
+![Documentation](docs/images/documentation.png)
+
+*In-app technical/product documentation*
+
+### Core Workflow
+
+```
+Detection → Tracking → Counting → Zones → Alerts → Results
+```
+
+---
+
 ## 1. Overview
 
 Visora AI is a computer-vision platform, not just a single-model demo. It takes a live or still
