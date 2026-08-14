@@ -37,4 +37,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt -r requirements-dev.txt
+      # The YOLO weights are gitignored; download them before tests so /detect
+      # and the model endpoints have a model to work with.
+      - run: python -c "from ultralytics import YOLO; YOLO('yolo11n.pt')"
       - run: python -m pytest tests -q
